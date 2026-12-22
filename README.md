@@ -1,4 +1,6 @@
-# Aseman-Atash | آسمانِ آتش (v3)
+# 🔥 Aseman-Atash | آسمانِ آتش (v3)
+
+**A 3D Military Simulation Game Built with Three.js**
 
 [English](#english) • [فارسی](#فارسی)
 
@@ -6,98 +8,307 @@
 
 ## English
 
-A 3D browser game built with **Three.js (r187)** and **WebGL 2**, featuring a bilingual Persian/English interface.
+Aseman-e Atash is a 3D browser-based military simulation game built with **Three.js (r187)** and **WebGL 2**, featuring a bilingual Persian/English interface.
 
-### Quick Start (Offline Single File)
-1. Download `Aseman-Atash.html` (~31 MB).
-2. Open it directly in a modern **Chrome** or **Edge** browser with **WebGL 2** support (no internet connection or installation required).
+Explore a detailed military base, operate vehicles and launchers, complete missions, and experience an immersive 3D environment.
 
-### Controls & Game Modes
-- **Mission (`Enter Base`):** Walk to the command desk with `W`, press `E`, and pick a mission card.
-- **Launcher Driving:** Drive with `W`, brake with `Space`, exit after stopping with `E`.
-- **Jeep Tour:** Drive/steer with `W` / `A` / `D`, toggle camera distance with `V`.
-- **Practice:** Open time and loadout settings with `B`, then apply and reset.
-- **Map & Menu:** Open the map with `M` (left-click to pin, right-click to remove), pause menu with `Esc`.
-- **Launch Camera:** Switch angles with `C`, orbit around the rocket with the mouse, return with `Space`.
-- **Settings:** Switch language (English/Persian), base name (up to 24 chars), graphics quality, and camera style (classic / over-the-shoulder); saved in `localStorage`.
-- **Group Patrol (Melty):** Full code is inside `game/` (`P` broadcast position, `Space` handbrake, `Backspace` return to route).
+### 🎮 Gameplay Gallery
 
-### Run & Edit Locally
+<!-- Add your gameplay screenshots to the screenshots/ folder -->
+
+<!--
+![Main Menu](screenshots/main-menu.png)
+![Gameplay](screenshots/gameplay.png)
+![Military Base](screenshots/military-base.png)
+-->
+
+### 🚀 Quick Start — Offline Single-File Version
+
+1. Download `Aseman-Atash.html` (approximately 31 MB).
+2. Open it directly in a modern **Google Chrome** or **Microsoft Edge** browser.
+3. Make sure your browser supports **WebGL 2**.
+
+No installation or internet connection is required to play the standalone version.
+
+### 🎯 Controls & Game Modes
+
+| Feature | Controls / Instructions |
+|---|---|
+| Mission (`Enter Base`) | Walk to the command desk using `W`, press `E`, and select a mission card. |
+| Launcher Driving | Drive with `W`, brake with `Space`, and exit after stopping with `E`. |
+| Jeep Tour | Drive and steer with `W` / `A` / `D`; toggle camera distance with `V`. |
+| Practice Mode | Open time and loadout settings with `B`, then apply and reset. |
+| Map | Open with `M`; left-click to place a pin and right-click to remove it. |
+| Pause Menu | Press `Esc`. |
+| Launch Camera | Switch camera angles with `C`, orbit around the rocket using the mouse, and return with `Space`. |
+| Settings | Change language, base name, graphics quality, and camera style. |
+| Group Patrol (Melty) | Additional group patrol code is available in `game/`. Use `P` to broadcast position, `Space` for handbrake, and `Backspace` to return to the route. |
+
+### ⚙️ Settings
+
+The game includes configurable options:
+
+- Persian and English interface.
+- Custom military base name (up to 24 characters).
+- Adjustable graphics quality.
+- Classic and over-the-shoulder camera styles.
+- Browser-based settings persistence using `localStorage`.
+
+### 💻 Run & Edit Locally
+
+You can run the development version locally using Python 3.
+
+**Windows:**
+
 ```bash
-# Windows
 py -3 run_local.py
+```
 
-# macOS / Linux
+**macOS / Linux:**
+
+```bash
 python3 run_local.py
 ```
 
-Rebuild the single-file offline version after editing `game/`:
+Open the local URL displayed in your terminal.
+
+### 🔧 Build the Offline Single-File Version
+
+After editing the source files inside `game/`, rebuild the standalone HTML version:
+
 ```bash
 python3 offline.py --output my-game.html
 ```
 
-### Repository Structure
-- `Aseman-Atash.html` — Offline single-file build
-- `game/` — Core source code, assets, index.html, and SOURCES.md
-- `tools/` — Scripts for regenerating terrain, maps, and clouds
-- `renderer-source/` — Optional source entry for rebuilding the 3D renderer
-- `run_local.py` & `offline.py` — Local dev server and single-file bundler
-- `README-FA.txt` — Full Persian text guide
+This generates a single HTML file containing the bundled game.
 
-### Online Demo (GitHub Pages)
+### 📁 Repository Structure
 
-The web version lives in `game/`. To host it online, enable `Settings → Pages → GitHub Actions` and add a workflow that deploys `./game`.
+```text
+Aseman-Atash/
+│
+├── Aseman-Atash.html       # Offline single-file game
+├── game/                   # Core source code and game assets
+│   ├── index.html
+│   └── SOURCES.md
+│
+├── tools/                  # Terrain, map, and cloud generation tools
+├── renderer-source/        # Optional renderer source files
+│
+├── run_local.py            # Local development server
+├── offline.py              # Single-file build utility
+│
+└── README-FA.txt           # Persian documentation
+```
 
-### Credits & Licenses
+### 🌐 Online Demo — GitHub Pages
 
-Third-party library and asset credits (Three.js r187, three-mesh-bvh, Vazirmatn font, Poly Haven, and Natural Earth) are listed in `game/SOURCES.md`.
+The browser-based development version is located in the `game/` directory.
+
+To publish it using GitHub Pages:
+
+1. Open the repository settings.
+2. Navigate to **Settings → Pages**.
+3. Select **GitHub Actions** as the deployment source.
+4. Configure a workflow to deploy the contents of the `game/` directory.
+
+Once deployment is configured successfully, the game can be accessed at:
+
+https://vahidbabaee.github.io/Aseman-Atash/
+
+### 🛠️ Technologies
+
+- JavaScript
+- Three.js (r187)
+- WebGL 2
+- HTML5
+- CSS3
+- Python 3
+
+### 📜 Credits & Licenses
+
+Third-party libraries, fonts, and assets used in this project include:
+
+- Three.js
+- three-mesh-bvh
+- Vazirmatn font
+- Poly Haven
+- Natural Earth
+
+For detailed asset credits, attribution, and license information, see:
+
+[game/SOURCES.md](game/SOURCES.md)
+
+### 💾 Releases & Updates
+
+Check the repository's **Releases** section for published versions and downloadable builds.
+
+### ⚠️ Notes
+
+- WebGL 2 support is required.
+- The standalone HTML version is designed for offline gameplay.
+- Some optional features may require additional services or integrations.
+- Browser settings are stored locally and are not automatically synchronized between devices.
+- Performance depends on your hardware and browser configuration.
+
+### 👨‍💻 Developer
+
+**Vahid Babaee**
+
+GitHub: [@vahidbabaee](https://github.com/vahidbabaee)
 
 ---
 
 ## فارسی
 
-یک بازی وب سه‌بعدی مبتنی بر Three.js (r187) و WebGL 2 با رابط دوزبانه (فارسی / انگلیسی).
+# 🔥 آسمانِ آتش (نسخه ۳)
 
-### اجرای سریع (نسخه آفلاین)
-1. فایل `Aseman-Atash.html` (حدود ۳۱ مگابایت) را دانلود کنید.
-2. آن را مستقیماً در مرورگر به‌روز **Chrome** یا **Edge** با پشتیبانی WebGL 2 باز کنید (بدون نیاز به اینترنت یا نصب برنامه).
+آسمان آتش یک بازی شبیه‌ساز نظامی سه‌بعدی مبتنی بر مرورگر است که با استفاده از **Three.js (r187)** و **WebGL 2** توسعه داده شده است.
 
-### کنترل‌ها و حالت‌های بازی
-- **مأموریت (ورود به پایگاه):** با `W` به میز فرماندهی نزدیک شوید و `E` را بزنید تا کارت مأموریت انتخاب کنید.
-- **رانندگی با لانچر:** حرکت با `W`، ترمز با `Space`، پیاده شدن پس از توقف با `E`.
-- **گردش با جیپ:** حرکت و پیچیدن با `W`، `A`، `D` و تغییر فاصله دوربین با `V`.
-- **تمرین:** تنظیم ساعت و تجهیزات با `B` و «اعمال و بازچینی».
-- **نقشه و منو:** نقشه با `M` (سنجاق با کلیک چپ و حذف با کلیک راست)، منوی توقف با `Esc`.
-- **تماشای پرتاب:** تغییر زاویه با `C`، چرخش دور موشک با ماوس و بازگشت با `Space`.
-- **تنظیمات:** تغییر زبان (فارسی/انگلیسی)، نام پایگاه (تا ۲۴ حرف)، کیفیت گرافیک و زاویه دوربین (کلاسیک / روی شانه)؛ ذخیره‌سازی در `localStorage` مرورگر انجام می‌شود.
-- **گشت گروهی (Melty):** کد کامل در پوشه `game/` موجود است (`P` اعلام موقعیت، `Space` ترمز دستی، `Backspace` بازگشت به مسیر).
+این بازی دارای رابط کاربری فارسی و انگلیسی بوده و شامل پایگاه نظامی سه‌بعدی، تأسیسات زیرزمینی، خودروهای نظامی، لانچرها، مأموریت‌های مختلف و محیطی با جزئیات سه‌بعدی است.
 
-### اجرا و ویرایش محلی
+### 🎮 تصاویر بازی
+
+<!-- تصاویر بازی را در پوشه screenshots قرار دهید -->
+
+<!--
+![منوی اصلی](screenshots/main-menu.png)
+![محیط بازی](screenshots/gameplay.png)
+![پایگاه نظامی](screenshots/military-base.png)
+-->
+
+### 🚀 اجرای سریع — نسخه تک‌فایلی آفلاین
+
+1. فایل `Aseman-Atash.html` را دانلود کنید (حدود ۳۱ مگابایت).
+2. آن را مستقیماً با مرورگر به‌روز **Google Chrome** یا **Microsoft Edge** باز کنید.
+3. مطمئن شوید مرورگر از **WebGL 2** پشتیبانی می‌کند.
+
+برای اجرای نسخه تک‌فایلی، نیازی به نصب برنامه یا اتصال اینترنت نیست.
+
+### 🎯 کنترل‌ها و حالت‌های بازی
+
+| قابلیت | کنترل و توضیحات |
+|---|---|
+| مأموریت (`ورود به پایگاه`) | با `W` به میز فرماندهی نزدیک شوید، `E` را بزنید و کارت مأموریت را انتخاب کنید. |
+| رانندگی با لانچر | حرکت با `W`، ترمز با `Space` و پیاده‌شدن پس از توقف با `E`. |
+| گردش با جیپ | حرکت و فرمان با `W`، `A` و `D`؛ تغییر فاصله دوربین با `V`. |
+| حالت تمرین | با `B` تنظیمات زمان و تجهیزات را باز کنید و سپس اعمال و بازچینی کنید. |
+| نقشه | با `M` نقشه را باز کنید؛ کلیک چپ برای قراردادن نشان و کلیک راست برای حذف آن. |
+| منوی توقف | با `Esc`. |
+| دوربین پرتاب | تغییر زاویه با `C`، چرخش دور موشک با ماوس و بازگشت با `Space`. |
+| گشت گروهی (Melty) | کد مربوط به این قابلیت در پوشه `game/` قرار دارد. با `P` موقعیت را ارسال کنید، `Space` ترمز دستی و `Backspace` بازگشت به مسیر است. |
+
+### ⚙️ تنظیمات بازی
+
+- انتخاب زبان فارسی یا انگلیسی.
+- انتخاب نام اختصاصی پایگاه (حداکثر ۲۴ حرف).
+- تنظیم کیفیت گرافیکی.
+- انتخاب زاویه دوربین کلاسیک یا روی شانه.
+- ذخیره تنظیمات در حافظه محلی مرورگر با استفاده از `localStorage`.
+
+### 💻 اجرا و ویرایش محلی
+
+برای اجرای نسخه توسعه، Python 3 را نصب کنید.
+
+**ویندوز:**
+
 ```bash
-# ویندوز
 py -3 run_local.py
+```
 
-# مک و لینوکس
+**لینوکس و مک:**
+
+```bash
 python3 run_local.py
 ```
 
-برای ساخت دوباره فایل تکی پس از ویرایش فایل‌های داخل `game/`:
+سپس آدرس محلی نمایش‌داده‌شده در ترمینال را در مرورگر باز کنید.
+
+### 🔧 ساخت نسخه تک‌فایلی آفلاین
+
+پس از ویرایش فایل‌های داخل پوشه `game/`، برای ساخت دوباره نسخه تک‌فایلی بازی دستور زیر را اجرا کنید:
+
 ```bash
 python3 offline.py --output my-game.html
 ```
 
-### ساختار مخزن
-- `Aseman-Atash.html` — نسخه تکی و آفلاین بازی
-- `game/` — کدهای اصلی، دارایی‌ها، index.html و SOURCES.md
-- `tools/` — اسکریپت‌های بازسازی زمین، نقشه و ابرها
-- `renderer-source/` — ورودی اختیاری بازسازی موتور نمایش سه‌بعدی
-- `run_local.py` و `offline.py` — اجرای سرور محلی و ساخت نسخه تکی
-- `README-FA.txt` — راهنمای کامل متنی فارسی
+این دستور یک فایل HTML مستقل و شامل فایل‌های بسته‌بندی‌شده بازی ایجاد می‌کند.
 
-### انتشار آنلاین (GitHub Pages)
+### 📁 ساختار مخزن
 
-نسخه تحت وب در پوشه `game/` قرار دارد؛ برای انتشار آنلاین، در `Settings → Pages → GitHub Actions` را انتخاب کنید و یک workflow برای deploy کردن `./game` اضافه کنید.
+```text
+Aseman-Atash/
+│
+├── Aseman-Atash.html       # نسخه تک‌فایلی آفلاین
+├── game/                   # کدهای اصلی و دارایی‌های بازی
+│   ├── index.html
+│   └── SOURCES.md
+│
+├── tools/                  # ابزارهای تولید زمین، نقشه و ابر
+├── renderer-source/        # فایل‌های اختیاری موتور نمایش
+│
+├── run_local.py            # اجرای سرور محلی
+├── offline.py              # ابزار ساخت نسخه تک‌فایلی
+│
+└── README-FA.txt           # راهنمای فارسی
+```
 
-### منابع و مجوزها
+### 🌐 اجرای آنلاین — GitHub Pages
 
-جزئیات کتابخانه‌ها و دارایی‌های استفاده‌شده در `game/SOURCES.md` آمده است.
+نسخه تحت وب بازی در پوشه `game/` قرار دارد.
+
+برای انتشار بازی با GitHub Pages:
+
+1. وارد تنظیمات مخزن شوید.
+2. به بخش **Settings → Pages** بروید.
+3. گزینه **GitHub Actions** را به‌عنوان منبع انتشار انتخاب کنید.
+4. یک Workflow برای انتشار محتوای پوشه `game/` تنظیم کنید.
+
+پس از تنظیم موفق انتشار، بازی از طریق آدرس زیر در دسترس خواهد بود:
+
+https://vahidbabaee.github.io/Aseman-Atash/
+
+### 🛠️ فناوری‌های استفاده‌شده
+
+- JavaScript
+- Three.js (r187)
+- WebGL 2
+- HTML5
+- CSS3
+- Python 3
+
+### 📜 منابع و مجوزها
+
+کتابخانه‌ها، فونت‌ها و منابع استفاده‌شده در پروژه شامل موارد زیر هستند:
+
+- Three.js
+- three-mesh-bvh
+- فونت Vazirmatn
+- Poly Haven
+- Natural Earth
+
+برای مشاهده جزئیات منابع، اعتبار سازندگان و مجوزها به فایل زیر مراجعه کنید:
+
+[game/SOURCES.md](game/SOURCES.md)
+
+### 💾 نسخه‌ها و به‌روزرسانی‌ها
+
+برای مشاهده نسخه‌های منتشرشده و دریافت فایل‌های بازی، به بخش **Releases** مخزن GitHub مراجعه کنید.
+
+### ⚠️ نکات مهم
+
+- اجرای بازی به پشتیبانی مرورگر از WebGL 2 نیاز دارد.
+- نسخه تک‌فایلی HTML برای اجرای آفلاین طراحی شده است.
+- برخی قابلیت‌های اختیاری ممکن است به سرویس‌ها یا یکپارچه‌سازی‌های اضافی نیاز داشته باشند.
+- تنظیمات مرورگر به‌صورت محلی ذخیره می‌شوند و بین دستگاه‌ها همگام‌سازی خودکار ندارند.
+- عملکرد بازی به سخت‌افزار و تنظیمات مرورگر بستگی دارد.
+
+### 👨‍💻 سازنده
+
+**Vahid Babaee**
+
+گیت‌هاب: [@vahidbabaee](https://github.com/vahidbabaee)
+
+---
+
+**ساخته‌شده با ❤️ برای علاقه‌مندان به بازی‌های سه‌بعدی و شبیه‌سازهای نظامی.**
