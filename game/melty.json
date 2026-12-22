@@ -1,0 +1,22 @@
+{
+ "multiplayer": {
+  "maxPlayers": 4
+ },
+ "achievements": [
+  {
+   "id": "driver",
+   "title": "پشت فرمان",
+   "description": "برای اولین بار سوار لانچر شو."
+  },
+  {
+   "id": "first",
+   "title": "بازگشت موفق",
+   "description": "یک مأموریت را با موفقیت به پایان برسان."
+  },
+  {
+   "id": "stars",
+   "title": "سه ستاره",
+   "description": "در یکی از مأموریت‌ها سه ستاره بگیر."
+  }
+ ]
+}
